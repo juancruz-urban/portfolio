@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { ArrowUpRight, Check, Mail, Menu, X } from 'lucide-react'
 
-const projects = [
+const projects = [{ name: 'Club A Sex Shop', type: 'E-commerce', description: 'E-commerce para un sex shop', image: '/sex-shop.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'violet', link: 'https://sex-shop-ecommerce-oyax.vercel.app/' },
   { name: 'Football Manager Web', type: 'Juego web', category: 'games', description: 'Simulador de director técnico para gestionar tu propio equipo.', image: '/jogo.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'lime', link: 'https://fm-web-ochre.vercel.app/' },
    { name: 'QR-Generator', type: 'Aplicación web', description: 'Generador de codigo QR.', image: '/qrgen.png', tags: ['JavaScript','React', 'Typescript'], accent: 'blue', github: 'https://github.com/juancruz-urban/QR-generator',link:'https://qr-generator-jet-chi.vercel.app/' },
   { name: 'Focus Area', type: 'Extensión de navegador', description: 'Una herramienta para concentrarte en un área determinada de la pantalla.', image: '/focusarea-demo.png', tags: ['React', 'JavaScript'], accent: 'violet', link: 'https://chromewebstore.google.com/detail/focus-area/almpahabbffopaofopkjgfakdlindpmn' },
@@ -13,7 +13,7 @@ const projects = [
   { name: 'Recetapp', type: 'Producto con IA', description: 'Elegí ingredientes y generá recetas con inteligencia artificial.', image: '/Screenshot 2025-03-06 at 11-17-39 Recetapp.png', tags: ['React', 'Express', 'IA'], accent: 'coral', link: 'https://recetapp-pi.vercel.app/', github: 'https://github.com/juancruz-urban/Recetapp' },
   { name: 'Truco Online', type: 'Juego web', category: 'games', description: 'Juego de truco online para jugar contra una inteligencia artificial.', image: '/Screenshot 2025-02-08 at 14-25-08 Truco online.png', tags: ['React', 'JavaScript', 'Bootstrap'], accent: 'coral', link: 'https://truco-online.vercel.app/', github: 'https://github.com/juancruz-urban/truco-online' },
   { name: 'MVP Landing Template', type: 'Landing page', description: 'Template de landing para lanzar una aplicación genérica.', image: '/mvp-template.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'blue', link: 'https://mvp-landing-template.vercel.app/' },
-  { name: 'Chat Online', type: 'Aplicación web', description: 'Chat en tiempo real construido con WebSockets.', image: '/chat.png', tags: ['JavaScript', 'Node.js', 'Socket.io'], accent: 'blue', github: 'https://github.com/juancruz-urban/Chat' },
+  
 ]
 
 const skills = ['React', 'TypeScript', 'Next.js', 'JavaScript', 'Node.js', 'Express', 'SQL', 'GitHub']
