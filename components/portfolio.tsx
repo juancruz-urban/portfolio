@@ -3,7 +3,9 @@
 import { useState } from 'react'
 import { ArrowUpRight, Check, Mail, Menu, X } from 'lucide-react'
 
-const projects = [{ name: 'Club A Sex Shop', type: 'E-commerce', description: 'E-commerce para un sex shop', image: '/sex-shop.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'violet', link: 'https://sex-shop-ecommerce-oyax.vercel.app/' },
+const projects = [
+  { name: 'Telar MVP', type: 'E-commerce temaplate', description: 'Template para e-commerce', image: '/telar.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'lime', link: 'https://e-commerce-mvp-phi.vercel.app/' },
+  { name: 'Club A Sex Shop', type: 'E-commerce', description: 'E-commerce para un sex shop', image: '/sex-shop.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'violet', link: 'https://sex-shop-ecommerce-oyax.vercel.app/' },
   { name: 'Football Manager Web', type: 'Juego web', category: 'games', description: 'Simulador de director técnico para gestionar tu propio equipo.', image: '/jogo.png', tags: ['React', 'JavaScript', 'TypeScript'], accent: 'lime', link: 'https://fm-web-ochre.vercel.app/' },
    { name: 'QR-Generator', type: 'Aplicación web', description: 'Generador de codigo QR.', image: '/qrgen.png', tags: ['JavaScript','React', 'Typescript'], accent: 'blue', github: 'https://github.com/juancruz-urban/QR-generator',link:'https://qr-generator-jet-chi.vercel.app/' },
   { name: 'Focus Area', type: 'Extensión de navegador', description: 'Una herramienta para concentrarte en un área determinada de la pantalla.', image: '/focusarea-demo.png', tags: ['React', 'JavaScript'], accent: 'violet', link: 'https://chromewebstore.google.com/detail/focus-area/almpahabbffopaofopkjgfakdlindpmn' },
